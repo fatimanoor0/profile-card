@@ -1,0 +1,127 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+body {
+  
+  font-family: "Inter", sans-serif;
+  background-color: #f2f1f9; 
+  color: #2e2b3f; 
+
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px; 
+}
+
+.card {
+  background-color: #816969;
+  width: 100%;
+  max-width: 340px; 
+  border-radius: 20px; 
+  box-shadow: 0 10px 30px rgba(108, 99, 255, 0.18);
+  overflow: hidden; 
+  text-align: center;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(108, 99, 255, 0.25);
+}
+
+@media (min-width: 480px) {
+  .card {
+    max-width: 380px;
+  }
+}
+
+.card__header {
+  background: linear-gradient(135deg, #625f93, #3b3760); 
+  padding: 40px 20px 30px; 
+}
+
+.card__photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 4px solid #ffffff;
+  object-fit: cover; 
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+  margin-bottom: 16px; 
+}
+
+.card__name {
+  font-family: "Poppins", sans-serif; 
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #751d1d;
+  margin-bottom: 4px;
+}
+
+.card__title {
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #aea9e9; 
+  letter-spacing: 0.3px;
+}
+
+.card__bio {
+  padding: 24px 28px; 
+}
+
+.card__bio p {
+  font-size: 0.95rem;
+  line-height: 1.6; 
+  color: #e1deec;
+}
+
+.card__footer {
+  padding: 0 20px 28px;
+}
+
+.social-list {
+  list-style: none; 
+  display: flex;
+  justify-content: center;
+  gap: 16px; 
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%; 
+  background-color: #f2f1f9;
+  color: #6c63ff;
+  font-size: 1.1rem;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(108, 99, 255, 0.15);
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.social-link:hover {
+  background-color: #6c63ff;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+.social-link--linkedin:hover {
+  background-color: #0077b5;
+}
+
+.social-link--github:hover {
+  background-color: #333333;
+}
+
+.social-link--twitter:hover {
+  background-color: #000000;
+}
